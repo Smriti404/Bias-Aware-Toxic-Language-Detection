@@ -30,10 +30,11 @@ This project develops an **NLP-based Toxic Comment Classification System** that 
 
 ## 📊 Dataset Overview
 
-<p align="center">
-<img src="screenshots/dataset_overview.png" width="900">
-</p>
+<h2>Dataset Overview</h2>
 
+<p align="center">
+  <img src="screenshots/dataset_overview.png" width="900">
+</p>
 ---
 
 ## 🧹 Text Preprocessing
