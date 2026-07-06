@@ -16,7 +16,7 @@ This project develops an **NLP-based Toxic Comment Classification System** that 
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 **Dataset:** Jigsaw Toxic Comment Classification Challenge
 
@@ -28,7 +28,7 @@ This project develops an **NLP-based Toxic Comment Classification System** that 
 
 ---
 
-## 📊 Dataset Overview
+## Dataset Overview
 
 <h2>Dataset Overview</h2>
 
@@ -37,7 +37,7 @@ This project develops an **NLP-based Toxic Comment Classification System** that 
 </p>
 ---
 
-## 🧹 Text Preprocessing
+## Text Preprocessing
 
 The following preprocessing techniques were applied before training:
 
@@ -72,7 +72,7 @@ min_df = 3
 
 ---
 
-## 📈 Comment Length Distribution
+## Comment Length Distribution
 
 <p align="center">
 <img src="screenshots/comment_length_distribution.png" width="700">
@@ -80,7 +80,7 @@ min_df = 3
 
 ---
 
-# 🤖 Machine Learning Models
+#  Machine Learning Models
 
 The following models were trained and evaluated:
 
@@ -91,7 +91,7 @@ The following models were trained and evaluated:
 
 ---
 
-# 📊 Performance Comparison
+#  Performance Comparison
 
 | Model | Accuracy | Precision | Recall | F1 Score |
 |--------|----------|-----------|--------|----------|
@@ -104,7 +104,7 @@ Random Forest achieved the **highest F1 Score**, making it the best-performing m
 
 ---
 
-## 📊 Model Comparison
+##  Model Comparison
 
 <p align="center">
 <img src="screenshots/model_comparison.png" width="900">
@@ -112,7 +112,7 @@ Random Forest achieved the **highest F1 Score**, making it the best-performing m
 
 ---
 
-## 🏆 Best Model
+##  Best Model
 
 <p align="center">
 <img src="screenshots/best_model.png" width="700">
@@ -120,7 +120,7 @@ Random Forest achieved the **highest F1 Score**, making it the best-performing m
 
 ---
 
-## 📉 ROC Curve
+##  ROC Curve
 
 <p align="center">
 <img src="screenshots/roc_curve.png" width="700">
@@ -179,7 +179,7 @@ Bias-Aware-Toxic-Language-Detection
 
 ---
 
-# 🚀 Installation
+#  Installation
 
 Clone the repository
 
@@ -201,7 +201,7 @@ pip install -r requirements.txt
 
 ---
 
-# ▶️ Run the Project
+#  Run the Project
 
 Launch Jupyter Notebook
 
@@ -239,7 +239,7 @@ Run all cells sequentially.
 
 ---
 
-# 🔮 Future Improvements
+#  Future Improvements
 
 - Fine-tune **BERT**
 - Implement **RoBERTa**
@@ -250,7 +250,7 @@ Run all cells sequentially.
 
 ---
 
-# 📜 License
+#  License
 
 This project is licensed under the **MIT License**.
 
